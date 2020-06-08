@@ -1,5 +1,6 @@
 These are then names of Keynote Speakers we received as suggestions from Social Media for PyCon India 2020
 
+* Florian Bruhin [@the_compiler](https://twitter.com/the_compiler)
 * Vijay Kumar [@bravegnu](https://twitter.com/bravegnu)
 * Manivannan E [@ManithaE](https://twitter.com/ManithaE)
 * Kelsey Hightower [@kelseyhightower](https://twitter.com/kelseyhightower)
