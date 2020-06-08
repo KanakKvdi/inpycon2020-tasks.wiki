@@ -28,3 +28,32 @@ These are then names of Keynote Speakers we received as suggestions from Social 
 * https://twitter.com/lineotron
 * Anwesha Das [@anweshasrkr](https://twitter.com/anweshasrkr)
 * Tom Christie [@_tomchristie](https://twitter.com/_tomchristie)
+* Harrison Kinsley [@Sentdex](https://twitter.com/Sentdex)
+* Sanchit Balchandani [@inovizz](https://twitter.com/inovizz)
+* Ramanathan R (@ramanathanhari)[https://twitter.com/ramanathanhari]
+* Naomi Cedar (@NaomiCeder)[https://twitter.com/NaomiCeder]
+* Francois Chollet (@fchollet)[https://twitter.com/fchollet]
+* Parul Pandey (@pandeyparul)[https://twitter.com/pandeyparul]
+* Rahul Agarwal (@MLWhiz)[https://twitter.com/MLWhiz]
+* Aurelien Geron (@aureliengeron)[https://twitter.com/aureliengeron]
+* Brandon Rohree (@_brohrer_)[https://twitter.com/_brohrer_]
+* Amit Kumar (@iaktech)[https://twitter.com/iaktech]
+* Tarry Singh (@tarrysingh)[https://twitter.com/tarrysingh]
+* Jeremy Howard (@jeremyphoward)[https://twitter.com/jeremyphoward]
+* Brett Cannon (@brettsky)[https://twitter.com/brettsky]
+* Marc Garcia (@datapythonista)[https://twitter.com/datapythonista]
+* S Anand (@sanand0)[https://twitter.com/sanand0]
+* Anima AnandKumar (@AnimaAnandkumar)[https://twitter.com/AnimaAnandkumar]
+* Victor Stinner (@VictorStinner)[https://twitter.com/VictorStinner]
+* Joanna Nanjekye [@Captain_Joannah](https://twitter.com/Captain_Joannah)
+* Andrew Ng (@AndrewYNg)[https://twitter.com/AndrewYNg]
+* Jay Joshi (@Jay_Joshi_31)[https://twitter.com/Jay_Joshi_31]
+* Raymond Hettinger (@raymondh)[https://twitter.com/raymondh]
+* Ned Batchelder (@nedbat)[https://twitter.com/nedbat]
+* Katherine Jarmul (@kjam)[https://twitter.com/kjam]
+* Chandan Kumar (@raukadah)[https://twitter.com/raukadah]
+* Sebastian Raschka (@rasbt)[https://twitter.com/rasbt]
+* Chetan (@chetanweb)[https://twitter.com/chetanweb]
+* Armin Ronacher [@mitsuhiko](https://twitter.com/mitsuhiko)
+* https://twitter.com/thecodacus
+* Nabagata Saha [@nabagatasaha](https://twitter.com/nabagatasaha)
