@@ -22,3 +22,9 @@ These are then names of Keynote Speakers we received as suggestions from Social 
 * Sudalai Rajkumar [sudalairajkumar](https://twitter.com/sudalairajkumar)
 * Rohan Rao [@vopani](https://twitter.com/vopani)
 * Abhishek Thakur [@abhi1thakur](https://twitter.com/abhi1thakur)
+* Thea Flowers [@theavalkyrie](https://twitter.com/theavalkyrie)
+* Jake VanderPlas [@jakevdp](https://twitter.com/jakevdp)
+* David Beazley [@dabeaz](https://twitter.com/dabeaz)
+* https://twitter.com/lineotron
+* Anwesha Das [@anweshasrkr](https://twitter.com/anweshasrkr)
+* Tom Christie [@_tomchristie](https://twitter.com/_tomchristie)
