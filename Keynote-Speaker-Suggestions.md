@@ -33,7 +33,7 @@ These are then names of Keynote Speakers we received as suggestions from Social 
 * Sanchit Balchandani [@inovizz](https://twitter.com/inovizz)
 * Ramanathan R [@ramanathanhari](https://twitter.com/ramanathanhari)
 * Naomi Cedar [@NaomiCeder](https://twitter.com/NaomiCeder)
-* Francois Chollet [@fchollet](ttps://twitter.com/fchollet)
+* Francois Chollet [@fchollet](https://twitter.com/fchollet)
 * Parul Pandey [@pandeyparul](https://twitter.com/pandeyparul)
 * Rahul Agarwal [@MLWhiz](https://twitter.com/MLWhiz)
 * Aurelien Geron [@aureliengeron](https://twitter.com/aureliengeron)
