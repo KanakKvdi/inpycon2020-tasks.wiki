@@ -58,3 +58,5 @@ These are then names of Keynote Speakers we received as suggestions from Social 
 * Armin Ronacher [@mitsuhiko](https://twitter.com/mitsuhiko)
 * https://twitter.com/thecodacus
 * Nabagata Saha [@nabagatasaha](https://twitter.com/nabagatasaha)
+* Dr. Chuck from University of Michigan 
+[@drchuck](https://twitter.com/drchuck)
